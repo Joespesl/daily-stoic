@@ -1,0 +1,15 @@
+{
+  "name": "daily-stoic",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/daily-stoic.js",
+  "scripts": {
+    "start": "node src/daily-stoic.js",
+    "email": "node src/daily-stoic-email.js"
+  },
+  "dependencies": {
+    "dotenv": "latest",
+    "nodemailer": "latest",
+    "ollama": "latest"
+  }
+}
